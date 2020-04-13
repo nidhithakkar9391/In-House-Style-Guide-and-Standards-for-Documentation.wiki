@@ -51,9 +51,11 @@ A style guide is a set of standards for the writing and design of content. This 
 # Content Specific Guidelines for Technical Software Documentation
 ## General Guidelines
 * Use the actual icon instead of its name when you refer to the icon on the user interface.
+
 * Try to use active voice and avoid using passive voice in a sentence. 
   * Incorrect statement - The search result is shown when the Search button is clicked. 
   * Correct statement – Clicking the Search button displays the search result. 
+
 * Use the correct subject in a sentence. 
   * Use “You” as the subject for action. 
   * Use “The system” as the subject for responses. 
@@ -61,23 +63,31 @@ A style guide is a set of standards for the writing and design of content. This 
     * Correct Statement – You click the Import button to import the file. 
     * Incorrect Statement- The file is imported, and the status is updated. 
     * Correct Statements – The system imports the file and updates the status. 
+
 * Use the word “click” with a link, button, file, row, icon, or tab. 
   * Correct Statement - Click the Search button to get the search result. 
+
 * Use the word “select” with a checkbox, radio button, an item from a drop-down list, list box, menu, drop-down menu, popup menu, button menu, or tree. 
   * Correct Statement - Select the Gender radio button. 
+
 * To remove a check mark from the checkbox, use a sentence “clear a checkbox”. 
+
 * Use of appears/displays/shows: 
   * Appear: Use appear as an intransitive verb when describing a new window, page, or pane that the user navigates to. 
     * Correct Statement - The View Details window appears when you click on View button. 
   * Displays: Use display as a transitive verb.
     * Correct Statement - The system displays a message. 
-  * Show: Use show when describing something that is to be shown on page or screen. 
+  * Show: Use show when describing something that is to be shown on page or screen.
+ 
 * Use of application/system: 
   * Application: Use application to refer to the UI that the user interacts with. 
     * Correct Statement - Log on to the application. 
    * System: Use system to refer generically to any background processing that does not require user intervention. 
      * Correct Statement - The system validates that selling price is greater than list price. 
+
 * Do not use ‘&’. Use ‘and’. 
+
 * Do not use ‘above’ to refer to content found at an earlier position in a document. Use ‘earlier’ or ‘preceding’. 
+
 * Do not use ‘below’ to refer to a content found at later position in a document. Use ‘following’ or ‘subsequent’. 
 
